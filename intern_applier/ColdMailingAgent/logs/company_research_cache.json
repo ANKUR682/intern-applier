@@ -4606,5 +4606,53 @@
     "engineering_focus": "Scalable web applications, backend services, and high-performance APIs",
     "best_matched_project": "AI Mock Interview Platform (Next.js & AI)",
     "personal_hook": "I really admire how Capgemini is solving complex architectural challenges in this space."
+  },
+  "arya.ag": {
+    "company": "arya.ag",
+    "domain": "Agri-Tech & Supply Chain Finance",
+    "core_product": "arya.ag is a digital platform connecting farmers, warehouses, and buyers through an integrated ecosystem that provides storage, credit, and market linkages.",
+    "engineering_focus": "Building scalable backend microservices, robust financial transaction processing, and data-driven supply chain management systems integrated with cloud-native infrastructure.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly interested in how your team manages the complexity of real-time supply chain data and financial transactions, as I enjoy building performant backends and containerized systems that can reliably handle concurrent, high-stakes operations."
+  },
+  "hcl technologies ltd": {
+    "company": "HCL Technologies Ltd",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "HCL Technologies provides global IT services and consulting, focusing on digital engineering, cloud migration, and enterprise software solutions for large-scale clients.",
+    "engineering_focus": "Development of scalable microservices, cloud-native enterprise applications, and robust data integration pipelines to support complex digital transformation projects.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly interested in how HCL manages large-scale distributed systems and containerized architectures to deliver enterprise-grade software, as my work on a sandboxed code execution engine gave me a deep appreciation for building reliable, backend-heavy infrastructure."
+  },
+  "jindal power": {
+    "company": "Jindal Power",
+    "domain": "Energy & Power Infrastructure",
+    "core_product": "Jindal Power is a leading independent power producer focused on the generation and distribution of thermal and renewable energy.",
+    "engineering_focus": "Building robust industrial IoT systems, real-time power grid monitoring tools, and scalable data management platforms to optimize plant operations and resource distribution.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how Jindal Power is applying large-scale distributed systems and real-time data processing to solve the complex backend challenges inherent in modern power grid management."
+  },
+  "amagi": {
+    "company": "Amagi",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Amagi provides cloud-based SaaS solutions for broadcast and streaming TV, enabling content owners to create, manage, and monetize linear channels and dynamic ad insertions.",
+    "engineering_focus": "Developing high-concurrency distributed systems for real-time video processing, low-latency ad insertion pipelines, and scalable cloud-native infrastructure on AWS.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "Building a sandboxed code execution engine gave me a first-hand look at the complexities of container isolation and resource management, which I am eager to apply to the high-scale media orchestration challenges your team solves at Amagi."
+  },
+  "highradius": {
+    "company": "HighRadius",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "HighRadius provides an AI-powered integrated receivables platform that automates the order-to-cash cycle for large-scale global enterprises.",
+    "engineering_focus": "They focus on processing high-volume financial transactions through scalable distributed microservices, complex data integration pipelines, and AI-driven workflow automation.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "Building a containerized execution engine gave me a deep appreciation for the kind of robust, fault-tolerant backend architecture required to handle the massive transaction volumes at HighRadius."
+  },
+  "atlassian": {
+    "company": "Atlassian",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Atlassian builds collaborative software tools like Jira, Confluence, and Trello that help teams manage projects, track issues, and streamline workflows at scale.",
+    "engineering_focus": "They focus on building highly scalable, distributed multi-tenant architectures, complex microservices orchestration, and low-latency cloud-native platforms that support millions of concurrent global users.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following how Atlassian handles massive concurrency in your collaboration suites, and I am eager to contribute to those scaling challenges using my experience in building sandboxed, containerized backend systems."
   }
 }
