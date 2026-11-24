@@ -4742,5 +4742,21 @@
     "engineering_focus": "The engineering team focuses on building highly reliable distributed systems, low-latency API integrations with financial institutions, and secure, transaction-heavy backend architectures.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I’ve spent a lot of time building sandboxed execution environments and backend systems, and I’m particularly drawn to how your team manages the complexity of real-time financial data processing and reliable distributed workflows."
+  },
+  "clear": {
+    "company": "CLEAR",
+    "domain": "Fintech & SaaS",
+    "core_product": "Clear is a fintech SaaS platform providing solutions for tax filing, invoicing, and compliance automation for enterprises and individuals.",
+    "engineering_focus": "The engineering team focuses on building high-scale distributed systems to handle complex tax computation engines, reliable data reconciliation, and secure, high-throughput financial microservices.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am drawn to Clear because your platform requires the same level of robust, fault-tolerant backend architecture and containerized execution logic that I implemented when building my custom sandboxed code execution engine."
+  },
+  "ashok leyland": {
+    "company": "Ashok Leyland",
+    "domain": "Automotive & Industrial Manufacturing",
+    "core_product": "Ashok Leyland designs and manufactures a wide range of commercial vehicles, including buses, trucks, and defense transport solutions.",
+    "engineering_focus": "Developing robust IoT-enabled fleet management systems, real-time vehicle telemetry data pipelines, and scalable backend services for logistics and supply chain optimization.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly interested in how your engineering team manages the backend architecture for real-time telemetry data processing, as it parallels the challenges of resource isolation and high-concurrency I addressed while building my sandboxed code execution engine."
   }
 }
