@@ -4758,5 +4758,29 @@
     "engineering_focus": "Developing robust IoT-enabled fleet management systems, real-time vehicle telemetry data pipelines, and scalable backend services for logistics and supply chain optimization.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I am particularly interested in how your engineering team manages the backend architecture for real-time telemetry data processing, as it parallels the challenges of resource isolation and high-concurrency I addressed while building my sandboxed code execution engine."
+  },
+  "morgan stanley": {
+    "company": "Morgan Stanley",
+    "domain": "Fintech & Financial Services",
+    "core_product": "Morgan Stanley is a global investment bank that builds sophisticated platforms for institutional securities, wealth management, and investment research.",
+    "engineering_focus": "They focus on high-frequency trading systems, low-latency distributed architectures, and secure, fault-tolerant backend services capable of processing massive financial datasets in real-time.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly drawn to Morgan Stanley's engineering culture because of the complex, low-latency challenges involved in building financial systems that require both high availability and rigorous data consistency."
+  },
+  "xpressbees": {
+    "company": "Xpressbees",
+    "domain": "E-commerce & High-Scale Marketplaces",
+    "core_product": "Xpressbees provides end-to-end e-commerce logistics, supply chain solutions, and same-day delivery services for major retail brands across India.",
+    "engineering_focus": "Building high-concurrency microservices, real-time tracking systems, and robust distributed logistics pipelines that handle millions of shipments with minimal latency.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am drawn to Xpressbees because solving complex logistics at your scale requires the exact kind of containerized architecture and high-throughput backend systems I developed for my code execution engine."
+  },
+  "happiest minds technologies": {
+    "company": "Happiest Minds Technologies",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Happiest Minds provides digital transformation services through agile software development, cloud infrastructure management, and AI-driven enterprise solutions.",
+    "engineering_focus": "They focus on building scalable cloud-native microservices, modernizing enterprise architectures, and implementing secure, high-availability backend systems across complex digital ecosystems.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am drawn to your focus on building resilient enterprise architectures, as my experience creating a sandboxed code execution engine gave me a deep appreciation for the complexities of containerization and reliable backend infrastructure."
   }
 }
