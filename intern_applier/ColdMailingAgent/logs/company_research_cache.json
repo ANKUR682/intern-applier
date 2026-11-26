@@ -4782,5 +4782,53 @@
     "engineering_focus": "They focus on building scalable cloud-native microservices, modernizing enterprise architectures, and implementing secure, high-availability backend systems across complex digital ecosystems.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I am drawn to your focus on building resilient enterprise architectures, as my experience creating a sandboxed code execution engine gave me a deep appreciation for the complexities of containerization and reliable backend infrastructure."
+  },
+  "iskcon": {
+    "company": "ISKCON",
+    "domain": "Non-Profit & Content Distribution Systems",
+    "core_product": "ISKCON manages large-scale digital platforms for devotional content delivery, global event management, and complex donation processing systems.",
+    "engineering_focus": "Building highly available distributed systems for global content delivery, secure payment gateways, and scalable database architectures to handle high-traffic digital engagement.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how you manage large-scale data delivery and backend systems, and I would love to contribute my experience in building sandboxed, high-performance architectures to support your global digital initiatives."
+  },
+  "zypp electric": {
+    "company": "Zypp Electric",
+    "domain": "Quick Commerce & Logistics",
+    "core_product": "Zypp Electric operates a tech-enabled fleet of electric scooters and an AI-driven logistics platform to provide last-mile delivery services for e-commerce and grocery companies.",
+    "engineering_focus": "The engineering team focuses on high-concurrency fleet management systems, real-time geolocation tracking, route optimization algorithms, and scalable microservices to handle delivery logistics at scale.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "Building my own code execution engine with Docker and Redis gave me a deep appreciation for the kind of low-latency backend architecture required to manage real-time fleet operations and vehicle tracking at your scale."
+  },
+  "adiuvo diagnostics pvt. ltd.": {
+    "company": "Adiuvo Diagnostics Pvt. Ltd.",
+    "domain": "HealthTech & MedTech AI",
+    "core_product": "Adiuvo Diagnostics develops AI-powered automated microscopy devices and diagnostic software for real-time identification of skin conditions, wounds, and infections.",
+    "engineering_focus": "Building low-latency computer vision pipelines, secure diagnostic data processing, and scalable cloud-based backend infrastructure to manage high-resolution medical imaging workloads.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am drawn to your work because building the infrastructure to run secure, containerized diagnostic workflows at scale mirrors the technical challenges I solved while developing my multi-language code execution engine."
+  },
+  "rear (renewable energy association of rajasthan)": {
+    "company": "REAR (Renewable Energy Association of Rajasthan)",
+    "domain": "Energy & Sustainability Tech",
+    "core_product": "REAR acts as a professional body fostering the development and implementation of renewable energy infrastructure and policy initiatives across Rajasthan.",
+    "engineering_focus": "Building scalable backend systems to manage energy data pipelines, IoT sensor integration, and real-time monitoring of decentralized power grids.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am eager to apply my experience with Dockerized execution environments and distributed data systems to help improve the reliability and scale of your energy monitoring infrastructure."
+  },
+  "156. tata steel": {
+    "company": "156. Tata Steel",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Tata Steel is a multinational steel-making company that integrates large-scale industrial manufacturing with complex global supply chain and distribution management systems.",
+    "engineering_focus": "Development of high-scale enterprise resource planning, distributed supply chain monitoring systems, and robust backend infrastructure to handle complex logistics and inventory data.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how Tata Steel manages its complex distribution backend, and I would love to contribute my experience building isolated, scalable execution environments to your digital transformation efforts."
+  },
+  "navi technologies": {
+    "company": "Navi Technologies",
+    "domain": "Fintech & Financial Services",
+    "core_product": "Navi Technologies is a digital-first financial services company providing instant personal loans, home loans, mutual funds, and health insurance via a mobile-centric platform.",
+    "engineering_focus": "The engineering team focuses on building low-latency, high-availability microservices, robust financial transaction processing, and scalable event-driven systems to support millions of concurrent users.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "Building a sandboxed code execution engine gave me a deep appreciation for the backend reliability and secure orchestration required to handle complex processes at scale, which is exactly the kind of engineering rigor I want to bring to Navi's financial infrastructure."
   }
 }
