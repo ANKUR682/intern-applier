@@ -4830,5 +4830,61 @@
     "engineering_focus": "The engineering team focuses on building low-latency, high-availability microservices, robust financial transaction processing, and scalable event-driven systems to support millions of concurrent users.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "Building a sandboxed code execution engine gave me a deep appreciation for the backend reliability and secure orchestration required to handle complex processes at scale, which is exactly the kind of engineering rigor I want to bring to Navi's financial infrastructure."
+  },
+  "broadcom": {
+    "company": "Broadcom",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Broadcom develops a broad portfolio of semiconductor and infrastructure software solutions that power complex enterprise networks, data centers, and cloud-native environments.",
+    "engineering_focus": "The engineering focus centers on building high-performance systems-level software, complex distributed infrastructure management, and large-scale enterprise automation platforms using C++, Java, and Go.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have spent my recent semesters building sandboxed execution engines and backend infrastructure, and I am genuinely fascinated by how Broadcom manages the massive scale and reliability requirements inherent in its infrastructure software."
+  },
+  "sailpoint": {
+    "company": "SailPoint",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "SailPoint provides an AI-driven identity security platform that automates the management and governance of user access across complex enterprise environments.",
+    "engineering_focus": "They focus on building highly scalable, multi-tenant microservices and distributed systems that process massive datasets of identity access permissions with rigorous security and compliance requirements.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly drawn to how SailPoint manages complex authorization logic at scale, as my experience building sandboxed execution engines and backend systems has taught me how to prioritize performance and reliability when handling critical enterprise infrastructure."
+  },
+  "standard chartered": {
+    "company": "Standard Chartered",
+    "domain": "Fintech & Banking",
+    "core_product": "Standard Chartered provides international banking services, digital financial solutions, and trade finance infrastructure across global markets.",
+    "engineering_focus": "Building highly secure, low-latency financial transaction systems, distributed microservices architectures, and robust cloud-native APIs to support global banking operations.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly drawn to how Standard Chartered maintains rigorous security and performance standards in your transaction systems, and I’m eager to apply my experience with Dockerized execution environments and distributed backend architecture to help solve similar scale challenges."
+  },
+  "finova capital": {
+    "company": "FINOVA CAPITAL",
+    "domain": "Fintech & Lending",
+    "core_product": "Finova Capital provides tech-enabled credit solutions and financial services to MSMEs in semi-urban and rural India through a digitally-driven loan disbursement process.",
+    "engineering_focus": "Building robust, secure backend systems for loan origination, credit scoring automation, and high-concurrency transaction processing using scalable microservices architecture.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly interested in how your team handles the reliability and data consistency requirements inherent in digital lending, as I have been building performant backend systems and containerized environments to solve similar challenges in high-stakes transaction platforms."
+  },
+  "tata advanced systems": {
+    "company": "Tata Advanced Systems",
+    "domain": "Aerospace, Defense & Strategic Systems",
+    "core_product": "Tata Advanced Systems develops integrated solutions for aerospace, defense, and homeland security, including mission-critical software for unmanned aerial vehicles, radar systems, and secure communication networks.",
+    "engineering_focus": "Development of high-reliability, low-latency backend systems, secure distributed architectures, and complex data processing pipelines integrated into mission-critical hardware.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "Building an isolated, sandboxed execution environment gave me a deep appreciation for the stability and security requirements needed when designing backend infrastructure for complex, mission-critical systems like those at Tata Advanced Systems."
+  },
+  "urban ladder": {
+    "company": "Urban Ladder",
+    "domain": "E-commerce & High-Scale Marketplaces",
+    "core_product": "Urban Ladder is a premium omnichannel furniture and home decor retailer that provides a seamless digital shopping experience integrated with robust supply chain logistics.",
+    "engineering_focus": "They focus on building scalable backend architectures, inventory management systems, and high-concurrency order processing engines to support a seamless customer experience across digital and physical touchpoints.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following Urban Ladder's digital transformation and am particularly interested in how you manage the complex backend orchestration required to maintain real-time inventory consistency and order fulfillment at scale."
+  },
+  "zivame": {
+    "company": "Zivame",
+    "domain": "E-commerce & High-Scale Marketplaces",
+    "core_product": "Zivame is an omnichannel intimate wear brand that leverages a sophisticated e-commerce platform to manage personalized shopping experiences and supply chain logistics at scale.",
+    "engineering_focus": "The engineering team focuses on building high-concurrency e-commerce backends, personalized recommendation engines, and scalable microservices to handle complex inventory management and user-centric data flows.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I’ve been closely following Zivame’s growth in the D2C space and am genuinely excited about the challenge of building the kind of performant, low-latency backend systems required to keep such a high-traffic e-commerce engine running smoothly."
   }
 }
