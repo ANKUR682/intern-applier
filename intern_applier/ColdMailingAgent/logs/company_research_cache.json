@@ -4886,5 +4886,69 @@
     "engineering_focus": "The engineering team focuses on building high-concurrency e-commerce backends, personalized recommendation engines, and scalable microservices to handle complex inventory management and user-centric data flows.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I’ve been closely following Zivame’s growth in the D2C space and am genuinely excited about the challenge of building the kind of performant, low-latency backend systems required to keep such a high-traffic e-commerce engine running smoothly."
+  },
+  "158. hindalco industries": {
+    "company": "158. Hindalco Industries",
+    "domain": "Manufacturing & Industrial Automation",
+    "core_product": "Hindalco Industries is a global leader in aluminum and copper manufacturing, focusing on heavy industrial processing and sustainable metal production.",
+    "engineering_focus": "Building robust industrial IoT systems, supply chain optimization engines, and data-intensive platforms to monitor complex manufacturing plant operations and distributed logistics.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how you manage large-scale data and operational systems, as my work on building sandboxed execution engines and distributed backends has made me keen to solve similar performance and reliability challenges in a heavy industrial setting."
+  },
+  "mobile premier league (mpl)": {
+    "company": "Mobile Premier League (MPL)",
+    "domain": "E-commerce & High-Scale Marketplaces",
+    "core_product": "Mobile Premier League (MPL) is a real-money gaming platform that hosts a wide variety of skill-based mobile games and fantasy sports tournaments for millions of users.",
+    "engineering_focus": "They manage high-concurrency real-time gaming sessions, low-latency transaction processing, and massive-scale distributed backend systems to ensure fair play and system reliability.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I’ve spent a lot of time building sandboxed execution engines and distributed backends, so I'm really drawn to how MPL handles the high-concurrency demands of real-time gaming infrastructure."
+  },
+  "larsen & toubro (l&t)": {
+    "company": "Larsen & Toubro (L&T)",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Larsen & Toubro is a multinational conglomerate focused on large-scale infrastructure, heavy engineering, and digital transformation services through its L&T Technology Services (LTTS) division.",
+    "engineering_focus": "Development of scalable industrial IoT platforms, secure enterprise-grade microservices, and high-availability backend systems for complex global infrastructure operations.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following L&T's work in digitizing industrial workflows and am particularly interested in how your team handles the backend complexity and containerization strategies required to manage such large-scale enterprise deployments."
+  },
+  "renew": {
+    "company": "ReNew",
+    "domain": "Renewable Energy & Sustainability Tech",
+    "core_product": "ReNew is a leading decarbonization and renewable energy company that develops, owns, and operates utility-scale solar and wind energy projects across India.",
+    "engineering_focus": "Building complex IoT-based monitoring systems, high-frequency energy data pipelines, and scalable cloud infrastructure to optimize grid reliability and asset performance.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am deeply interested in how ReNew manages the massive scale of distributed energy data and would love to contribute my experience in building high-performance backend systems and containerized architectures to your engineering team."
+  },
+  "centre for science and environment": {
+    "company": "Centre for Science and Environment",
+    "domain": "Environmental Research & Policy Advocacy",
+    "core_product": "The Centre for Science and Environment (CSE) is a public interest research and advocacy organization that utilizes data-driven insights to influence policy on climate change, sustainable development, and environmental management.",
+    "engineering_focus": "Building robust data-driven platforms for environmental monitoring, public-facing digital archives, and scalable content management systems that handle high-volume policy reports and research data.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in applying my experience with sandboxed execution environments and scalable backend architecture to help digitize and streamline the large-scale data platforms that support your environmental research initiatives."
+  },
+  "eclypse": {
+    "company": "Eclypse",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Eclypse provides a collaborative design-to-code platform that enables engineering and design teams to build, document, and maintain high-quality UI component libraries.",
+    "engineering_focus": "The engineering team focuses on building low-latency code generation engines, complex state management for design systems, and highly scalable cloud-based development environments.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have spent a significant amount of time building sandboxed execution environments using Docker and Redis, so I am really drawn to how Eclypse manages the performance and reliability of real-time code transpilation at scale."
+  },
+  "tanla platforms": {
+    "company": "Tanla Platforms",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Tanla Platforms provides a cloud-based communication platform that enables enterprises to securely connect with consumers via SMS, WhatsApp, and voice messaging at scale.",
+    "engineering_focus": "Managing high-volume, low-latency messaging traffic through robust microservices, distributed systems, and real-time data processing engines.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am drawn to Tanla because your platform processes massive volumes of enterprise messaging, and my experience building a sandboxed code execution engine gave me a solid foundation in managing backend resources and high-concurrency systems."
+  },
+  "itc ltd": {
+    "company": "ITC Ltd",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "ITC Ltd is a diversified conglomerate operating large-scale enterprise systems across FMCG, hospitality, paperboards, and agri-business supply chains.",
+    "engineering_focus": "Development of high-scale enterprise resource planning (ERP) systems, distributed supply chain management platforms, and robust data pipelines to manage complex transaction flows across regional operations.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how ITC manages the backend complexity of its massive supply chain infrastructure and would love to contribute to building the scalable services that keep those systems performant and reliable."
   }
 }
