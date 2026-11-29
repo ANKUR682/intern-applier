@@ -4950,5 +4950,21 @@
     "engineering_focus": "Development of high-scale enterprise resource planning (ERP) systems, distributed supply chain management platforms, and robust data pipelines to manage complex transaction flows across regional operations.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I am interested in how ITC manages the backend complexity of its massive supply chain infrastructure and would love to contribute to building the scalable services that keep those systems performant and reliable."
+  },
+  "revolut": {
+    "company": "Revolut",
+    "domain": "Fintech & Payments",
+    "core_product": "Revolut is a global financial super-app offering banking, currency exchange, stock trading, and cryptocurrency services to over 45 million customers.",
+    "engineering_focus": "They focus on building highly reliable, low-latency distributed systems and scalable microservices capable of handling millions of real-time financial transactions securely.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have spent the last year building sandboxed execution environments and high-concurrency backend services, and I am genuinely intrigued by how Revolut maintains system consistency and performance while scaling its infrastructure to support such a massive global user base."
+  },
+  "astrotalk": {
+    "company": "AstroTalk",
+    "domain": "Astrology & Consumer Tech",
+    "core_product": "AstroTalk is a real-time consultation platform connecting users with astrologers via live video, voice calls, and chat interfaces.",
+    "engineering_focus": "The platform manages high-concurrency real-time communications, low-latency live streaming integrations, and complex matchmaking algorithms within a scalable microservices architecture.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly interested in how your team handles the high-concurrency demand of live consults, as I recently built a sandboxed code execution engine that required similar precision in managing distributed backend processes and system resources."
   }
 }
