@@ -4966,5 +4966,37 @@
     "engineering_focus": "The platform manages high-concurrency real-time communications, low-latency live streaming integrations, and complex matchmaking algorithms within a scalable microservices architecture.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I am particularly interested in how your team handles the high-concurrency demand of live consults, as I recently built a sandboxed code execution engine that required similar precision in managing distributed backend processes and system resources."
+  },
+  "axis finance limited": {
+    "company": "Axis Finance Limited",
+    "domain": "Fintech & Financial Services",
+    "core_product": "Axis Finance Limited is a non-banking financial company providing diverse lending solutions, including corporate credit, SME financing, and retail loans.",
+    "engineering_focus": "The engineering team focuses on building secure, high-availability transaction processing systems, scalable backend architectures for loan management, and robust data integrity layers for financial compliance.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am drawn to your work because building reliable, isolated environments for code execution has given me a deep appreciation for the secure, low-latency backend systems required to manage complex financial data and transaction flows at scale."
+  },
+  "tcs": {
+    "company": "TCS",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "TCS provides large-scale IT services, consulting, and business solutions, developing enterprise-grade software and digital infrastructure for global Fortune 500 clients.",
+    "engineering_focus": "Development of scalable enterprise microservices, robust backend systems, and complex distributed architectures across cloud-native environments.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following how TCS manages massive-scale digital transformations and I am eager to apply my experience with containerized environments and backend execution engines to your enterprise infrastructure challenges."
+  },
+  "mahindra & mahindra ltd (m&m)": {
+    "company": "Mahindra & Mahindra Ltd (M&M)",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Mahindra & Mahindra Ltd is an automotive and farm equipment manufacturer that is rapidly digitizing its operations through smart mobility, connected vehicle platforms, and enterprise supply chain optimization.",
+    "engineering_focus": "Building scalable microservices, high-throughput IoT data ingestion pipelines for connected vehicles, and robust distributed systems to optimize complex manufacturing and logistics workflows.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly interested in how M&M manages the backend complexity of connected vehicle ecosystems and would love to contribute my experience in building sandboxed, containerized architectures to your team's scaling initiatives."
+  },
+  "salesforce": {
+    "company": "Salesforce",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Salesforce is a cloud-based CRM platform that provides comprehensive customer relationship management software and enterprise applications to help businesses manage sales, service, and marketing data.",
+    "engineering_focus": "The engineering focus centers on building highly available, multi-tenant distributed systems, secure API frameworks, and massive-scale data processing pipelines that support global enterprise workflows.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following how Salesforce manages multi-tenant architecture and I am particularly interested in how your backend systems maintain high reliability and performance while processing massive, concurrent enterprise workloads."
   }
 }
