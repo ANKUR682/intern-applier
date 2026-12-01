@@ -4998,5 +4998,69 @@
     "engineering_focus": "The engineering focus centers on building highly available, multi-tenant distributed systems, secure API frameworks, and massive-scale data processing pipelines that support global enterprise workflows.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I have been following how Salesforce manages multi-tenant architecture and I am particularly interested in how your backend systems maintain high reliability and performance while processing massive, concurrent enterprise workloads."
+  },
+  "affirm, inc": {
+    "company": "Affirm, Inc",
+    "domain": "Fintech & Payments",
+    "core_product": "Affirm provides a transparent financial services platform that offers flexible point-of-sale payment solutions, allowing consumers to pay for purchases over time without hidden fees.",
+    "engineering_focus": "The engineering team focuses on building highly available, fault-tolerant distributed systems and low-latency microservices that handle complex transaction processing, real-time credit decisioning, and secure financial data integrity.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I’ve spent a lot of time building sandboxed, containerized backends, and I’m really interested in how Affirm maintains such strict transactional consistency and high throughput while scaling its payment infrastructure."
+  },
+  "hcltech": {
+    "company": "HCLTech",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "HCLTech provides global digital transformation, engineering, and cloud services, powering large-scale IT infrastructure and enterprise software solutions for Fortune 500 companies.",
+    "engineering_focus": "The engineering team focuses on building scalable microservices, complex distributed systems, and robust cloud-native applications that integrate seamlessly with enterprise-grade data pipelines and backend architectures.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following HCLTech’s work on large-scale enterprise digital transformation and am particularly interested in how your team architected the backend infrastructure to maintain high availability and performance across such massive, distributed software ecosystems."
+  },
+  "blusmart mobility": {
+    "company": "BluSmart Mobility",
+    "domain": "Mobility & Logistics Tech",
+    "core_product": "BluSmart operates an all-electric, ride-hailing service integrated with a proprietary EV charging infrastructure network.",
+    "engineering_focus": "They manage high-concurrency real-time fleet tracking, dynamic load balancing for EV charging stations, and complex distributed scheduling algorithms to optimize ride-hailing operations.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following how BluSmart manages its complex fleet orchestration, and I am keen to apply my experience in building sandboxed, containerized backend systems to help optimize your high-frequency scheduling and charging logistics."
+  },
+  "clear (formerly cleartax)": {
+    "company": "Clear (formerly ClearTax)",
+    "domain": "Fintech & SaaS",
+    "core_product": "Clear provides a comprehensive fintech platform that simplifies tax filing, invoicing, and compliance for businesses and individuals through automation.",
+    "engineering_focus": "They focus on building high-reliability distributed systems that process large volumes of financial data, handle complex regulatory logic, and maintain secure, scalable microservices architectures.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am drawn to Clear because of the challenge in building robust, secure backend systems that process high-stakes financial data with the same level of architectural precision required for scalable sandboxed environments."
+  },
+  "loadshare networks pvt ltd": {
+    "company": "LoadShare Networks Pvt Ltd",
+    "domain": "Quick Commerce & Logistics",
+    "core_product": "LoadShare Networks provides a tech-enabled logistics platform that helps businesses manage last-mile delivery, order fulfillment, and supply chain operations through an integrated digital network.",
+    "engineering_focus": "Developing highly scalable distributed systems for real-time order tracking, route optimization, and high-throughput API services to handle complex logistics workflows across India.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am drawn to LoadShare because building your logistics platform requires the same kind of robust, containerized backend architecture I implemented for my sandboxed code execution engine to ensure reliable, high-concurrency performance."
+  },
+  "interglobe aviation ltd (indigo)": {
+    "company": "InterGlobe Aviation Ltd (IndiGo)",
+    "domain": "Travel & Logistics Tech",
+    "core_product": "IndiGo operates one of the world's largest low-cost airline networks, managing complex booking engines, flight operations, and real-time passenger services at massive scale.",
+    "engineering_focus": "They focus on high-concurrency reservation systems, real-time inventory management, distributed microservices, and robust cloud-native architecture to handle millions of search queries and bookings.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "Building my own sandboxed execution engine gave me a deep appreciation for the kind of low-latency architecture and resource management required to keep a massive, real-time booking platform running smoothly during peak traffic."
+  },
+  "bcg": {
+    "company": "BCG",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "BCG provides global management consulting services, increasingly supported by proprietary AI-driven decision engines, predictive analytics platforms, and digital transformation tools for enterprise clients.",
+    "engineering_focus": "Building robust, scalable data platforms and enterprise-grade internal tools that integrate complex AI models with distributed systems to optimize high-stakes business decision-making.",
+    "best_matched_project": "InternApplier (Full-Stack AI Automation)",
+    "personal_hook": "I have been following BCG X's work on integrating generative AI into enterprise workflows and would love to contribute my experience in building automated AI pipelines to your team’s digital transformation projects."
+  },
+  "porter": {
+    "company": "Porter",
+    "domain": "Quick Commerce & Logistics",
+    "core_product": "Porter is an intra-city logistics and delivery marketplace connecting businesses and individuals with a fleet of commercial vehicles for on-demand transport services.",
+    "engineering_focus": "The engineering team focuses on building high-concurrency routing engines, real-time location tracking systems, and scalable microservices architectures to optimize fleet allocation and delivery operations.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am deeply interested in how Porter manages high-concurrency logistics data and complex backend scheduling, as I recently built a sandboxed code execution engine that required similar rigor in managing isolated tasks and low-latency response times."
   }
 }
