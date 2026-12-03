@@ -5062,5 +5062,29 @@
     "engineering_focus": "The engineering team focuses on building high-concurrency routing engines, real-time location tracking systems, and scalable microservices architectures to optimize fleet allocation and delivery operations.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I am deeply interested in how Porter manages high-concurrency logistics data and complex backend scheduling, as I recently built a sandboxed code execution engine that required similar rigor in managing isolated tasks and low-latency response times."
+  },
+  "workday": {
+    "company": "Workday",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Workday provides a unified cloud-based software suite for global financial management, human capital management, and workforce planning for large-scale enterprises.",
+    "engineering_focus": "The engineering team focuses on building highly available, multi-tenant distributed systems capable of processing massive transactional datasets with strict security and low-latency performance requirements.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am particularly drawn to Workday’s ability to handle complex enterprise workflows at scale, and I would love to apply my experience with Docker-based sandboxing and backend optimization to your distributed systems challenges."
+  },
+  "sml isuzu": {
+    "company": "SML Isuzu",
+    "domain": "Automotive Manufacturing & Commercial Mobility",
+    "core_product": "SML Isuzu specializes in the manufacturing and distribution of commercial vehicles, including buses, ambulances, and specialized transport trucks.",
+    "engineering_focus": "The engineering focus centers on industrial IoT integration, fleet management telematics, supply chain optimization systems, and secure ERP backend architectures.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how SML Isuzu manages the backend complexity required to process real-time telematics data and optimize large-scale logistics operations, as it mirrors the containerized architecture and performance-critical systems I developed for my code execution platform."
+  },
+  "129. lupin": {
+    "company": "129. Lupin",
+    "domain": "Health-Tech & Consumer Healthcare",
+    "core_product": "LupinLife is the consumer healthcare division of Lupin, focusing on digital-first delivery of wellness products and patient-centric health solutions.",
+    "engineering_focus": "Building scalable e-commerce backends, robust supply chain integration, and secure, high-availability APIs to manage consumer data and health product distribution.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how you handle the backend complexity of scaling a consumer healthcare platform, and I would love to contribute my experience in building secure, containerized systems to help optimize your digital infrastructure."
   }
 }
