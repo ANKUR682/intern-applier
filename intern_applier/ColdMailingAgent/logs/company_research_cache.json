@@ -5086,5 +5086,53 @@
     "engineering_focus": "Building scalable e-commerce backends, robust supply chain integration, and secure, high-availability APIs to manage consumer data and health product distribution.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I am interested in how you handle the backend complexity of scaling a consumer healthcare platform, and I would love to contribute my experience in building secure, containerized systems to help optimize your digital infrastructure."
+  },
+  "titan company (eyewear)": {
+    "company": "Titan Company (Eyewear)",
+    "domain": "E-commerce & High-Scale Marketplaces",
+    "core_product": "Titan Company operates a massive omnichannel retail network, integrating digital e-commerce platforms with physical stores for brands like Titan Eye+.",
+    "engineering_focus": "Building highly scalable distributed systems to manage omnichannel inventory, high-traffic consumer checkout flows, and complex supply chain data pipelines.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how Titan manages the complex backend architecture required to sync high-volume inventory data between your digital storefronts and physical retail locations in real-time."
+  },
+  "131. biocon": {
+    "company": "131. Biocon",
+    "domain": "Biopharmaceuticals & Life Sciences Tech",
+    "core_product": "Biocon Biologics is a global biosimilars company focused on developing, manufacturing, and commercializing high-quality affordable biological therapies for chronic diseases.",
+    "engineering_focus": "Building robust enterprise digital ecosystems, data-driven supply chain management systems, and secure cloud platforms that integrate laboratory informatics with large-scale manufacturing pipelines.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how you build scalable systems to manage complex, data-heavy biological pipelines, and I would love to contribute my experience in dockerized environments and backend optimization to your digital transformation initiatives."
+  },
+  "texas instruments": {
+    "company": "Texas Instruments",
+    "domain": "Semiconductors & Embedded Systems",
+    "core_product": "Texas Instruments designs and manufactures analog and embedded processing semiconductors that power industrial, automotive, and personal electronics globally.",
+    "engineering_focus": "Building low-latency software infrastructure, highly reliable automated testing frameworks, and performant backend systems to support complex chip design and internal manufacturing operations.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am deeply interested in how you build robust, high-performance systems to manage complex data, as my work on sandboxed code execution platforms mirrors the need for the reliable, scalable backend infrastructure required in semiconductor design pipelines."
+  },
+  "edelweiss global markets": {
+    "company": "Edelweiss Global Markets",
+    "domain": "Fintech & Financial Services",
+    "core_product": "Edelweiss Global Markets provides institutional investors and corporate clients with comprehensive financial solutions, including trading, investment banking, and capital market services.",
+    "engineering_focus": "Building high-throughput, low-latency financial trading systems and robust backend infrastructure capable of processing complex, high-frequency data streams reliably.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have spent time building a sandboxed code execution engine to handle isolated process management and resource efficiency, and I am eager to apply those same principles of system reliability and low-latency architecture to the high-stakes trading platforms at Edelweiss."
+  },
+  "oracle india": {
+    "company": "Oracle India",
+    "domain": "SaaS & Enterprise Systems",
+    "core_product": "Oracle India focuses on building the Oracle Cloud Infrastructure (OCI) and enterprise-grade software suites that power mission-critical business applications globally.",
+    "engineering_focus": "The engineering team tackles high-scale distributed systems, database internals, and multi-tenant cloud architecture using Java, C++, and complex microservices.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following Oracle's work in building low-latency, multi-tenant cloud infrastructure and am eager to apply my experience in containerized sandboxing and backend resource management to your distributed systems challenges."
+  },
+  "thermax limited": {
+    "company": "Thermax Limited",
+    "domain": "Energy & Environmental Engineering Systems",
+    "core_product": "Thermax provides integrated solutions in energy and environment management, specializing in heating, cooling, water treatment, and chemical solutions for industrial processes.",
+    "engineering_focus": "Development of industrial IoT platforms, real-time monitoring of energy infrastructure, and scalable backend systems for data-intensive environmental control and resource management.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how your team builds the robust backend infrastructure necessary to process complex industrial data streams and optimize energy systems at scale."
   }
 }
