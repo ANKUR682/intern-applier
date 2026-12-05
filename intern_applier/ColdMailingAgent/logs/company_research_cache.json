@@ -5134,5 +5134,69 @@
     "engineering_focus": "Development of industrial IoT platforms, real-time monitoring of energy infrastructure, and scalable backend systems for data-intensive environmental control and resource management.",
     "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
     "personal_hook": "I am interested in how your team builds the robust backend infrastructure necessary to process complex industrial data streams and optimize energy systems at scale."
+  },
+  "mudrex": {
+    "company": "Mudrex",
+    "domain": "Fintech & Crypto Investment",
+    "core_product": "Mudrex is a global crypto-investment platform that allows users to invest in curated crypto-baskets, trade assets, and earn yields through automated portfolios.",
+    "engineering_focus": "Building high-concurrency trading engines, reliable distributed ledger integrations, and low-latency financial APIs that ensure secure, real-time transaction processing.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following how Mudrex manages high-volume order execution and real-time portfolio tracking, and I am keen to apply my experience with Docker-based sandboxing and backend scalability to support your growing trade infrastructure."
+  },
+  "aria matrix": {
+    "company": "Aria Matrix",
+    "domain": "AI & Enterprise Automation",
+    "core_product": "Aria Matrix develops advanced AI-driven solutions and intelligent automation platforms to streamline enterprise operations and decision-making workflows.",
+    "engineering_focus": "Development of scalable, high-concurrency backend systems, robust API integrations, and efficient data processing pipelines that support enterprise-grade AI model deployment.",
+    "best_matched_project": "InternApplier (Full-Stack AI Automation)",
+    "personal_hook": "I have been following how your team manages complex AI workflows, and I am eager to apply my experience in building automated data pipelines and scalable backend services to help solve your current engineering challenges."
+  },
+  "eki energy services": {
+    "company": "Eki Energy Services",
+    "domain": "Climate Tech & Sustainability SaaS",
+    "core_product": "Eki Energy Services provides carbon credit management and sustainability advisory solutions to help organizations track, report, and offset their carbon footprint.",
+    "engineering_focus": "Building secure, data-intensive backend architectures and distributed systems to handle large-scale environmental reporting metrics and carbon credit transaction tracking.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am interested in how your platform handles the data processing pipelines for sustainability reporting and would love to bring my experience in building robust, containerized backend systems to help scale your climate-tech infrastructure."
+  },
+  "crompton greaves consumer electricals ltd": {
+    "company": "Crompton Greaves Consumer Electricals Ltd",
+    "domain": "Consumer Electronics & IoT Ecosystems",
+    "core_product": "Crompton Greaves Consumer Electricals manufactures and distributes a wide range of consumer durables including fans, lighting, pumps, and household appliances.",
+    "engineering_focus": "Building scalable backend infrastructure to support smart home IoT connectivity, supply chain digitization, and robust e-commerce order management systems.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am fascinated by how Crompton is integrating smart IoT capabilities into traditional household hardware and would love to contribute to the backend systems that manage these connected device interactions at scale."
+  },
+  "idbi bank": {
+    "company": "IDBI Bank",
+    "domain": "Fintech & Banking",
+    "core_product": "IDBI Bank provides comprehensive retail, corporate, and digital banking services supported by a vast network of branches and digital transaction infrastructure.",
+    "engineering_focus": "Building secure, high-concurrency transaction processing systems, reliable distributed ledger backends, and robust API integrations for banking services.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am eager to apply my experience in building secure, containerized execution environments and scalable backend architectures to help IDBI Bank manage the complex demands of modern high-volume digital banking."
+  },
+  "common wealth bank": {
+    "company": "Common Wealth Bank",
+    "domain": "Fintech & Payments",
+    "core_product": "Commonwealth Bank provides comprehensive digital banking, financial services, and secure payment processing solutions to millions of retail and corporate customers.",
+    "engineering_focus": "Building high-availability, secure microservices architectures and distributed backend systems that manage large-scale transactional data with strict reliability and low-latency requirements.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I have been following how CommBank handles massive transactional concurrency, and I am keen to apply the experience I gained building containerized, sandboxed execution environments to your internal banking infrastructure."
+  },
+  "chalo": {
+    "company": "Chalo",
+    "domain": "Mobility & Public Transport Technology",
+    "core_product": "Chalo builds a technology platform that provides real-time bus tracking, digital ticketing solutions, and passenger information services for public transport networks.",
+    "engineering_focus": "Engineering challenges involve building highly scalable, low-latency distributed systems that process millions of real-time GPS coordinates and high-frequency ticketing transactions across diverse urban environments.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I'm particularly drawn to Chalo because building a reliable, real-time tracking engine at your scale mirrors the complex container orchestration and backend performance challenges I tackled while developing my multi-language code execution platform."
+  },
+  "bharat forge": {
+    "company": "Bharat Forge",
+    "domain": "Manufacturing & Industrial Engineering",
+    "core_product": "Bharat Forge is a global leader in metal forming, providing critical safety and chassis components for the automotive, aerospace, and industrial sectors.",
+    "engineering_focus": "Building robust industrial IoT systems, supply chain management platforms, and data-driven manufacturing execution systems that require high-availability backend services and distributed architecture.",
+    "best_matched_project": "Online Code Execution Platform (Docker & Backend)",
+    "personal_hook": "I am drawn to Bharat Forge because your transition toward smart manufacturing and industrial digitization presents the exact kind of complex backend and system integration challenges I enjoy solving with Docker and scalable infrastructure."
   }
 }
